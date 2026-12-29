@@ -2,7 +2,7 @@
 -- PawCare Clinic - Group 3 - Week 3 (Topic 11)
 -- One script: creates the whole database from empty, with sample data.
 --
--- Design: Thiha Thu's version 2 database, repository kaungkaung453/testing,
+-- Design: Thiha Thu's version 2 database, repository kaungkaung453/vet-clinic,
 --         branch integration/pawcare-v2, commit 3707a17 (29 December 2026).
 -- Put together into one file by Claude (AI assistant), which also added the
 -- comments and some sample data. See the data dictionary, section 6.
