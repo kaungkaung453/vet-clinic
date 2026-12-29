@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="gevepo3Qomy1ub1JyOB5">
+    <mxGraphModel background="#ffffff" adaptiveColors="none" dx="1391" dy="1066" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=30;fontStyle=1;" value="PawCare Clinic — System Architecture" vertex="1">
+          <mxGeometry height="50" width="1190" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xampp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;dashed=1;strokeWidth=2;fontSize=20;fontStyle=1;align=center;verticalAlign=top;spacingTop=4;" value="XAMPP (one computer)" vertex="1">
+          <mxGeometry height="265" width="870" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="box1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=20;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;b&gt;Client Browser&lt;/b&gt;&lt;br&gt;HTML, CSS,&lt;br&gt;JavaScript,&lt;br&gt;Bootstrap" vertex="1">
+          <mxGeometry height="190" width="190" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="box2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=20;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;b&gt;Web Server&lt;/b&gt;&lt;br&gt;Apache,&lt;br&gt;HTTP request&lt;br&gt;handling" vertex="1">
+          <mxGeometry height="190" width="190" x="360" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="box3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=20;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;b&gt;PHP Application&lt;/b&gt;&lt;br&gt;Customer,&lt;br&gt;Veterinarian,&lt;br&gt;Administrator,&lt;br&gt;Authentication,&lt;br&gt;Business Logic" vertex="1">
+          <mxGeometry height="190" width="190" x="680" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="box4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=20;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;b&gt;Database Server&lt;/b&gt;&lt;br&gt;MariaDB,&lt;br&gt;PawCare v2,&lt;br&gt;Constraints,&lt;br&gt;Triggers" vertex="1">
+          <mxGeometry height="190" width="190" x="1000" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow1" edge="1" parent="1" source="box1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=2;" target="box2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2" edge="1" parent="1" source="box2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=2;" target="box3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3" edge="1" parent="1" source="box3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=2;" target="box4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label1a" connectable="0" parent="arrow1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=18;labelBackgroundColor=none;" value="HTTP&lt;br&gt;request →" vertex="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-10" y="-32" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="label1b" connectable="0" parent="arrow1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=18;labelBackgroundColor=none;" value="← HTTP&lt;br&gt;response" vertex="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-10" y="32" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="label2a" connectable="0" parent="arrow2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=18;labelBackgroundColor=none;" value="runs PHP&lt;br&gt;file →" vertex="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="0" y="-32" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="label2b" connectable="0" parent="arrow2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=18;labelBackgroundColor=none;" value="← HTML&lt;br&gt;page" vertex="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="0" y="32" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="label3a" connectable="0" parent="arrow3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=18;labelBackgroundColor=none;" value="SQL query&lt;br&gt;(PDO) →" vertex="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="0" y="-32" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="label3b" connectable="0" parent="arrow3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=18;labelBackgroundColor=none;" value="← rows&lt;br&gt;of data" vertex="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="0" y="32" as="offset" /></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
