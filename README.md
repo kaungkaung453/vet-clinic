@@ -7,17 +7,16 @@ Graduation project (Topic #11) by **Kaung Sithu**, **Thiha Thu**, and **Yan Nain
 - MariaDB 10.4
 - Bootstrap 5
 
-## Local Setup (XAMPP)
-1. Clone this repository into `C:\xampp\htdocs\vet-clinic`.
-2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
-3. Open `http://localhost/phpmyadmin`, and import `database/schema_v2.sql`, then `database/seed_v2.sql`. They make the `pawcare_v2` database that the website uses.
-4. Check database credentials in `config/db.php` if your MySQL user/password differs from default XAMPP settings.
-5. Open `http://localhost/vet-clinic/public/login.php`.
+## Phase 9 on Windows XAMPP
 
-## Demo Accounts
-- **Admin:** `admin@vetclinic.local` / `password`
-- **Vet:** `vet1@vetclinic.local` / `password`
-- **Customer:** `customer@vetclinic.local` / `password`
+PawCare runs on [localhost](http://localhost/vet-clinic/public/login.php). The working site uses the restricted application login in explicit migrated mode. The database reviewer is provisioned, and historical classification review is disabled in the website.
 
-## Documents
-The Week 3 design documents are in [docs/week-3](docs/week-3).
+- **New local installation** — follow the [fresh installation procedure](database/deployment/README.md#fresh-installation). The CLI uses both SQL files and installs the complete enforcement package. Importing the SQL files manually leaves the application unable to verify its database.
+- **Existing original v2 database** — follow the [controlled migration procedure](database/deployment/README.md#existing-database-migration). It requires a verified backup and an approved database-specific manifest.
+- **Already deployed** — leave the database, users and local configuration in place. The installation checks compare against an initial data set and can fail after legitimate activity.
+
+The [deployment guide](database/deployment/README.md) covers the Windows configuration, privileges, verification evidence, backup and recovery. Keep `config/db.local.php`, credentials, encrypted stores and archives outside Git. The legacy `config/db.example.php` format does not configure the migrated Windows Apache site.
+
+## Release restrictions
+
+Fresh demo accounts require [local one-time provisioning](database/deployment/README.md#provision-local-demo-logins). Earlier demo credentials are publicly known. **Rotate every demo password before any public deployment**, including those previously published in this repository. Give the reviewing administrator an individual login before considering web review. Keep the site restricted to loopback pending a separate security review. Other applications running under the same Apache LocalSystem identity share its access to the site's files.
