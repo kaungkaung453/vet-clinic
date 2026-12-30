@@ -13,7 +13,7 @@ The ERD, the architecture diagram and the architecture document are not here yet
 
 `database/vet_clinic.sql` in this repository is the older, first database. The Week 3 design uses the script in this folder.
 
-The PHP code is in [kaungkaung453/testing](https://github.com/kaungkaung453/testing).
+The PHP code is in this repository. The commits made before 29 December 2026 came from the group's earlier repository, `testing`, with their authors and dates unchanged.
 
 ## Who made what
 
