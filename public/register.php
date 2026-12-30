@@ -1,6 +1,5 @@
-
 <?php
-require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../includes/database.php';
 require_once __DIR__ . '/../includes/auth_guard.php';
 require_once __DIR__ . '/../includes/csrf.php';
 
@@ -96,16 +95,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     full_name,
                     email,
                     password_hash,
-                    phone,
-                    role,
-                    status
+                    phone
                 ) VALUES (
                     :full_name,
                     :email,
                     :password_hash,
-                    :phone,
-                    'customer',
-                    'active'
+                    :phone
                 )
             ");
 
@@ -132,9 +127,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ) {
                 $errors[] = 'Unable to register with this email address.';
             } else {
-                error_log(
-                    'Registration error: ' . $e->getMessage()
-                );
+                logPawCareError('Registration failed', $e);
 
                 $errors[] = 'Registration failed. Please try again later.';
             }
